@@ -1,4 +1,4 @@
-# Start-up guide
+# Start up guide: new users, how to use this app
 
 Hello and welcome to the non-official VNDB Android app!
 
